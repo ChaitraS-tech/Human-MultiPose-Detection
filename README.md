@@ -1,212 +1,77 @@
-\# 🧍 Human Pose Estimation System
+# 🧘 Human Yoga Pose Detection System
 
+## 🎯 Project Overview
 
+This project is a **Human Yoga Pose Detection System** that uses **Computer Vision and Machine Learning** to identify and classify yoga poses from images or live video.
 
-\## 🎯 Project Overview
+The system detects body keypoints using MediaPipe and classifies poses using trained ML models.
 
+---
 
+## 🛠 Technologies Used
 
-This project is a \*\*multi-mode Human Pose Estimation System\*\* that integrates \*\*Computer Vision, Machine Learning, and Deep Learning\*\* to analyze human body movements in real time.
+* Python
+* OpenCV
+* MediaPipe
+* Scikit-learn
+* NumPy
 
+---
 
+## 🧠 Key Features
 
-It supports three major functionalities:
+* Real-time human pose detection
+* Yoga pose classification using ML models
+* Keypoint extraction using MediaPipe
+* Angle-based pose analysis
+* Works on images and webcam input
 
+---
 
+## 📂 Project Structure
 
-\* 🧘 \*\*Yoga Pose Detection\*\*
+Human-MultiPose-Detection/
 
-&#x20; Classifies yoga poses using trained models from images or live video.
-
-
-
-\* 🏋️ \*\*Fitness Exercise Recognition\*\*
-
-&#x20; Detects and identifies different workout postures.
-
-
-
-\* 🧍 \*\*Posture Correction\*\*
-
-&#x20; Evaluates body alignment and provides correctness feedback.
-
-
-
-\---
-
-
-
-\## 🛠 Technologies Used
-
-
-
-\* Python
-
-\* OpenCV
-
-\* MediaPipe
-
-\* TensorFlow / Keras
-
-\* Scikit-learn
-
-\* NumPy
-
-
-
-\---
-
-
-
-\## 🧠 Key Features
-
-
-
-\* Real-time human pose detection
-
-\* Multi-person keypoint tracking
-
-\* Angle-based posture evaluation
-
-\* Machine learning + deep learning models
-
-\* Low-light enhancement using Zero-DCE
-
-
-
-\---
-
-
-
-\## 📂 Project Structure
-
-
-
-```
-
-Human-Pose-Estimation/
-
-│
-
-├── datasets/
-
-│   ├── fitness\_poses/
-
-│   ├── yoga\_poses/
-
-│   └── posture\_correction/
-
-│
-
-├── mediapipe\_utils/
-
-│   ├── pose\_detection.py
-
-│   ├── angle\_calculation.py
-
-│   └── posture\_correction.py
-
-│
-
-├── enhancement/
-
-│   ├── zero\_dce\_model.py
-
-│   └── enhance\_image.py
-
-│
-
+├── mediapipe_utils/
 ├── models/
-
-│   ├── train\_fitness\_model.py
-
-│   ├── train\_yoga\_model.py
-
-│   ├── fitness\_model.pkl
-
-│   ├── yoga\_model.h5
-
-│
-
+├── test_images/
+├── enhancement/
 ├── main.py
-
-├── visualize\_results.py
-
+├── gui_app.py
+├── visualize_results.py
 ├── requirements.txt
-
 └── README.md
 
-```
+---
 
-
-
-\---
-
-
-
-\## ▶️ How to Run
-
-
+## ▶️ How to Run
 
 ```bash
-
 python -m venv venv
-
-venv\\Scripts\\activate
-
+venv\Scripts\activate
 pip install -r requirements.txt
-
 python main.py
-
 ```
 
+---
 
+## 📊 Applications
 
-\---
+* Yoga training assistance
+* Fitness posture analysis
+* Beginner yoga guidance systems
 
+---
 
+## 🚀 Future Improvements
 
-\## 📊 Applications
+* Add fitness exercise detection
+* Add posture correction module
+* Improve model accuracy with deep learning
+* Build web/mobile interface
 
+---
 
-
-\* Fitness tracking systems
-
-\* Yoga training assistants
-
-\* Healthcare posture monitoring
-
-\* Sports analytics
-
-
-
-\---
-
-
-
-
-
-\## 🚀 Future Improvements
-
-
-
-\* Mobile app integration
-
-\* Real-time feedback UI
-
-\* Deep learning model optimization
-
-
-
-\---
-
-
-
-\## 👨‍💻 Author
-
-
+## 👨‍💻 Author
 
 Chaitra M Soodi
-
-
-
