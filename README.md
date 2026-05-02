@@ -1,6 +1,6 @@
 # 🧘 Human Yoga Pose Detection System
 
-## 🎯 Project Overview
+##  Project Overview
 
 This project is a **Human Yoga Pose Detection System** that uses **Computer Vision and Machine Learning** to identify and classify yoga poses from images or live video.
 
@@ -8,7 +8,7 @@ The system detects body keypoints using MediaPipe and classifies poses using tra
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 
 * Python
 * OpenCV
@@ -18,7 +18,7 @@ The system detects body keypoints using MediaPipe and classifies poses using tra
 
 ---
 
-## 🧠 Key Features
+## Key Features
 
 * Real-time human pose detection
 * Yoga pose classification using ML models
@@ -28,7 +28,7 @@ The system detects body keypoints using MediaPipe and classifies poses using tra
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 Human-MultiPose-Detection/
 
@@ -44,7 +44,7 @@ Human-MultiPose-Detection/
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 ```bash
 python -m venv venv
@@ -55,7 +55,7 @@ python main.py
 
 ---
 
-## 📊 Applications
+##  Applications
 
 * Yoga training assistance
 * Fitness posture analysis
@@ -63,7 +63,7 @@ python main.py
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 
 * Add fitness exercise detection
 * Add posture correction module
